@@ -1,144 +1,74 @@
-# Marketing Company Website – E2E Testing with Playwright
+# Playwright E2E Automation Framework
+
+![Playwright](https://img.shields.io/badge/Playwright-Automation-green?logo=playwright)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
 
 ## Project Overview
 
-This project focuses on End-to-End (E2E) testing of a Marketing Company website using **Playwright** and **JavaScript**.
-
-The goal is to validate website functionality, user interactions, navigation, forms, and overall application behavior through automated testing.
+An End-to-End (E2E) test automation framework built with **Playwright and JavaScript** to test the TodoMVC React application.
 
 ## Tech Stack
+- JavaScript
+- Playwright
+- Node.js
+- Git & GitHub
+- GitHub Actions
 
-- **Automation Tool:** Playwright
-- **Programming Language:** TypeScript
-- **Test Framework:** Playwright Test
-- **Browser Coverage:** Chromium, Firefox, WebKit
-- **Version Control:** Git & GitHub
-- **Reporting:** HTML Report
-
-## Project Objectives
-
-- Automate important website user journeys.
-- Validate UI elements and functionality.
-- Test navigation and page interactions.
-- Verify form submissions and validations.
-- Identify functional issues through automated tests.
-- Generate test execution reports.
+## Framework Features
+- Page Object Model (POM)
+- Custom Fixtures
+- Reusable Methods
+- Data-Driven Testing
+- CRUD Operations
+- Positive & Negative Testing
+- Cross-Browser Testing
+- HTML Reporting
 
 ## Project Structure
 
 ```text
-marketing-company-playwright-e2e/
-│
+├── pages/
+├── fixtures/
+├── test-data/
 ├── tests/
-│   └── example.spec.ts
-│
-├── playwright.config.ts
+├── playwright.config.js
 ├── package.json
-├── package-lock.json
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
-*The structure may expand as additional test modules and Page Object Model (POM) components are implemented.*
-
-## Installation & Setup
-
-Clone the repository:
+## Installation
 
 ```bash
 git clone https://github.com/mituldas1999/marketing-company-playwright-e2e.git
-```
-
-Navigate to the project:
-
-```bash
 cd marketing-company-playwright-e2e
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Install Playwright browsers:
-
-```bash
 npx playwright install
 ```
 
-## Running Tests
-
-Run all tests:
+## Run Tests
 
 ```bash
 npx playwright test
-```
-
-Run tests in headed mode:
-
-```bash
 npx playwright test --headed
-```
-
-Run tests in UI mode:
-
-```bash
 npx playwright test --ui
-```
-
-Run tests on a specific browser:
-
-```bash
-npx playwright test --project=chromium
-```
-
-View HTML test report:
-
-```bash
 npx playwright show-report
 ```
 
-## Testing Scope
+## Browser Support
+- Chromium
+- Firefox
+- WebKit
 
-Planned test coverage includes:
+## Application Under Test
 
-- Homepage validation
-- Navigation menu testing
-- Page content verification
-- Contact form validation
-- Button and link functionality
-- Responsive UI testing
-- Cross-browser testing
-- Error handling and negative scenarios
-
-## Test Reporting
-
-Playwright HTML reports are used to review:
-
-- Passed test cases
-- Failed test cases
-- Execution duration
-- Error details
-- Screenshots and traces when configured
-
-## Future Improvements
-
-- Implement Page Object Model (POM).
-- Add reusable test utilities.
-- Integrate API testing.
-- Add test data management.
-- Configure GitHub Actions CI/CD.
-- Improve test coverage and reporting.
+https://todomvc.com/examples/react/dist/
 
 ## Author
 
 **DAS MITUL**
 
-SQA Engineer | Software Test Automation
+SQA Engineer | Test Automation Engineer
 
 GitHub: https://github.com/mituldas1999
 
----
-
-*This is an ongoing automation testing portfolio project. Test coverage and framework capabilities will be expanded progressively.*
+**Project Status:** Ongoing
