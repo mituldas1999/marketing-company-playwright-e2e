@@ -37,7 +37,7 @@ test.describe('TodoMVC - Task Management', () => {
     }
 
     const completeTask = async (task) => {
-      const item = page.getByRole('listitem')
+      const item = page.getByTestId('todo-item')
         .filter({ hasText: task });
 
       await item.getByTestId('todo-item-toggle').check();
@@ -51,7 +51,7 @@ test.describe('TodoMVC - Task Management', () => {
     await page.getByRole('link', { name: 'Active' }).click();
 
     await expect(
-      page.getByRole('listitem')
+      page.getByTestId('todo-item')
     ).toHaveCount(1);
 
     await expect(
@@ -61,7 +61,7 @@ test.describe('TodoMVC - Task Management', () => {
     await page.getByRole('link', { name: 'Completed' }).click();
 
     await expect(
-      page.getByRole('listitem')
+      page.getByTestId('todo-item')
     ).toHaveCount(4);
   });
 
@@ -74,7 +74,7 @@ test.describe('TodoMVC - Task Management', () => {
     await todoInput.fill('cast');
     await todoInput.press('Enter');
 
-    const nodeItem = page.getByRole('listitem')
+    const nodeItem = page.getByTestId('todo-item')
       .filter({ hasText: 'node' });
 
     await nodeItem.getByTestId('todo-item-toggle').check();
@@ -84,7 +84,7 @@ test.describe('TodoMVC - Task Management', () => {
     }).click();
 
     await expect(
-      page.getByRole('listitem')
+      page.getByTestId('todo-item')
     ).toHaveCount(1);
 
     await expect(
