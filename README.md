@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project focuses on End-to-End (E2E) testing of a Marketing Company website using **Playwright** and **TypeScript**.
+This project focuses on End-to-End (E2E) testing of a Marketing Company website using **Playwright** and **JavaScript**.
 
 The goal is to validate website functionality, user interactions, navigation, forms, and overall application behavior through automated testing.
 
